@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<body>
+    <form id="form-inscricao">
+        <label>Nome:</label>
+        <input type="text" id="nome">
+        <br>
+
+        <label>Idade:</label>        
+        <input type="number" id="idade">
+        <br>
+
+        <label>Nível de Experiência (1 a 10):</label>
+        <br>
+        
+        <input type="number" id="nivel">
+        <br>
+    </form>
+
+    <!-- DESAFIO 1 -->
+    <form id="form-dois">
+
+        <label>Senha:</label>
+        <input type="password" id="senha1">
+        <br>
+
+        <label>Confirme sua senha:</label>
+        <input type="password" id="senha2">
+        <br>
+
+    </form>
+
+    <!-- DESAFIO 2 -->
+    <form id="form-tres">
+
+        <label>É estudante?:</label>
+        <select id="estudante" name="studant">
+        <option value="sim">Sim</option>
+        <option value="nao">Não</option>
+        </select>
+    </form>
+
+    <!-- DESAFIO 3 -->
+     
+    <form>
+        <button type="button" onclick="validarTudo()">Validar</button>
+    </form>
+
+    <p id="mensagem1"></p>
+    <p id="mensagem2"></p>
+    <p id="mensagem3"></p>
+    <p id="mensagem4"></p>
+
+    <script src="/javascript/script.js"></script>
+
+</body>
+</html>
